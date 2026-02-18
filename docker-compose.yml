@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  career-bot:
+    build: .
+    container_name: career-intelligence-bot
+    restart: unless-stopped
+    environment:
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    networks:
+      - career-network
+
+networks:
+  career-network:
+    driver: bridge

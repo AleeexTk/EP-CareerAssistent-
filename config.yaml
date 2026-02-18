@@ -1,0 +1,18 @@
+database:
+  path: "data/career_intelligence.db"
+
+bot:
+  token: ""  # Заполняется из .env
+  admin_ids: []
+  log_channel_id: null
+  support_username: null
+
+engine:
+  max_recommendations: 3
+  min_confidence_threshold: 0.6
+  enable_explainability: true
+  log_all_decisions: true
+
+logging:
+  level: "INFO"
+  file: "logs/career_assistant.log"

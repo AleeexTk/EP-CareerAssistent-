@@ -1,0 +1,30 @@
+C:\Users\Alex Bear\OneDrive\Desktop\EvoPyramid_career_assist\venv\Lib\site-packages\pydantic\_internal\_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'allow_population_by_field_name' has been renamed to 'validate_by_name'
+  warnings.warn(message, UserWarning)
+Traceback (most recent call last):
+  File "C:\Users\Alex Bear\OneDrive\Desktop\EvoPyramid_career_assist\src\main.py", line 151, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Alex Bear\OneDrive\Desktop\EvoPyramid_career_assist\src\main.py", line 99, in main
+    initialize_data({
+    ~~~~~~~~~~~~~~~^^
+        'vacancy_repo': vacancy_repo,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        'company_repo': company_repo
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    })
+    ^^
+  File "C:\Users\Alex Bear\OneDrive\Desktop\EvoPyramid_career_assist\src\main.py", line 53, in initialize_data
+    companies = mock_ingestor.generate_mock_companies(20)
+  File "C:\Users\Alex Bear\OneDrive\Desktop\EvoPyramid_career_assist\src\ingestion\mock_ingestor.py", line 364, in generate_mock_companies
+    company = Company(
+              ^^^^^^^
+NameError: name 'Company' is not defined
+
+STDOUT:
+Starting Career Intelligence Assistant v1.0
+==================================================
+Initializing repositories...
+DEBUG: company_repo type: <class 'storage.company_repository.CompanyRepository'>
+DEBUG: company_repo dir: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', '_ensure_tables', '_row_to_company', 'db', 'get_company', 'get_company_by_domain', 'get_company_by_name', 'get_company_count', 'save_company']
+Initializing test data...
